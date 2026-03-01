@@ -1,0 +1,5 @@
+--- bw_orig.txt	2026-03-01 12:36:13
++++ bw_mod.txt	2026-03-01 12:36:13
+@@ -1 +1 @@
+-Analyzed 1 file for 85 file signatures (187 magic patterns) in 6.0 milliseconds
++Analyzed 1 file for 85 file signatures (187 magic patterns) in 2.0 milliseconds

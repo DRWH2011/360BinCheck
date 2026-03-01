@@ -1,0 +1,7 @@
+# ignore extracted and large binaries
+*.bin
+extractions/
+original/
+modified/
+*.hex
+
